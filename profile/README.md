@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-clara.png">
+    <img src="logo-escura.png" alt="Logo da Star Conect" width="360">
+  </picture>
+</p>
+
 # Star Conect Telecom
 
 Somos um provedor de internet por fibra óptica de Currais Novos, no Rio Grande do Norte. Atendemos mais de 14 cidades, com mais de 500 km de fibra.
